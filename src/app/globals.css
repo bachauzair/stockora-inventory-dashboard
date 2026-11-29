@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #172B4D;
+  --color-brand-deepnavy: #10213A;
+  --color-brand-green: #16A36A;
+  --color-brand-lightgreen: #E8F7EF;
+  --color-brand-bg: #F5F7FA;
+  --color-brand-card: #FFFFFF;
+  --color-brand-text: #202B3C;
+  --color-brand-muted: #738096;
+  --color-brand-border: #E4E9F0;
+  --color-brand-warning: #E9A23B;
+  --color-brand-danger: #DC4C4C;
+}
+
+:root {
+  --background: #F5F7FA;
+  --foreground: #202B3C;
+  --navy: #172B4D;
+  --deepnavy: #10213A;
+  --green: #16A36A;
+  --lightgreen: #E8F7EF;
+  --border-color: #E4E9F0;
+  --muted-text: #738096;
+}
+
+* {
+  border-color: #E4E9F0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #F5F7FA;
+  color: #202B3C;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  min-height: 100vh;
+}
+
+/* Custom modern scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Print specific styles for invoices and purchase orders */
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-shadow-none {
+    box-shadow: none !important;
+    border: 1px solid #E2E8F0 !important;
+  }
+}
